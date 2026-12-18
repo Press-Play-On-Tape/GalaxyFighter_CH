@@ -1,0 +1,16 @@
+{
+  "id": "galaxyfighters",
+  "title": "GALAXY FIGHTERS",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "A fixed shooter. The enemy forms up across the sky, then peels off in swooping dives. Shoot them down, win back a fighter the bosses carry off in their beams to fly two at once, and score big in the challenge stages. Needs GALAXY.DAT on the SD card.",
+  "genre": "Shooter",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "LEFT / RIGHT", "action": "Move the fighter"},
+    {"control": "A", "action": "Fire; on the title, put a credit in and start"},
+    {"control": "START / SELECT", "action": "Pause; on the title, start (hold START 3 s: back to the game menu)"},
+    {"control": "B", "action": "On the title: the high scores"},
+    {"control": "UP / DOWN", "action": "High score entry: change the letter (LEFT / RIGHT move, A saves)"}
+  ]
+}
